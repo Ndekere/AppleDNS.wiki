@@ -14,5 +14,18 @@
 
 8) [81-year-old self-learning programming, Apple’s oldest iOS developer: realizing dreams is not an age problem](https://gainwithndekere.com/81-year-old-self-learning-programming-apples-oldest-ios-developer-realizing-dreams-is-not-an-age-problem/index.htm)
 
+9) [The US court ruled that Qualcomm violated the anti-monopoly law and charged companies such as Apple for excessive patent fees.](https://gainwithndekere.com/the-us-court-ruled-that-qualcomm-violated-the-anti-monopoly-law-and-charged-companies-such-as-apple-for-excessive-patent-fees/index.htm)
+
+10) [Apple paves the way for new machines to clear inventory: iPhone China market may continue to cut prices](https://gainwithndekere.com/apple-paves-the-way-for-new-machines-to-clear-inventory-iphone-china-market-may-continue-to-cut-prices/index.htm)
+
+11) [Apple’s TV app gets a new look](https://gainwithndekere.com/apples-tv-app-gets-a-new-look/index.htm)
+
+12) [Former security officer: Google was wrong to please China with the ‘Dragonfly’ project.](https://gainwithndekere.com/former-security-officer-google-was-wrong-to-please-china-with-the-dragonfly-project/index.htm)
+
+13) [Amazon & Google (the two major US Tech companies) are facing stricter antitrust review](https://gainwithndekere.com/amazon-google-the-two-major-us-tech-companies-are-facing-stricter-antitrust-review/index.htm)
+
+14) [Huawei has recently made headlines in Africa. local mobile phones and Internet access are all based on Chinese companies.](https://gainwithndekere.com/huawei-has-recently-made-headlines-in-africa-and-local-mobile-phones-and-internet-access-are-all-based-on-chinese-companies/index.htm)
+
+15) [7 years of huge losses of 100 billion! The most powerful “bar” in the mobile phone industry](https://gainwithndekere.com/7-years-of-huge-losses-of-100-billion-the-most-powerful-bar-in-the-mobile-phone-industry/index.htm)
 
 
